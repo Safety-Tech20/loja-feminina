@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Boutique Bella — Moda Feminina & Acessórios</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preload" href="styles.css" as="style">
+  <meta name="description" content="Loja de roupas femininas e acessórios. Visual conservado, bonito e dinâmico.">
+</head>
+<body>
+  <a class="skip-to-content" href="#conteudo">Pular para o conteúdo</a>
+  <header class="header">
+    <div class="container header__inner">
+      <button class="btn-icon header__menu-btn" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+        <!-- Icone hamburguer -->
+        <span class="hamburger" aria-hidden="true"></span>
+      </button>
+      <a href="#" class="logo" aria-label="Boutique Bella">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MDAiIGhlaWdodD0iMTIwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZmZmZmZmIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiNiMzVhN2YiPkJvdXRpcXVlIEJlbGxhPC90ZXh0Pgo8L3N2Zz4=" alt="Logo Boutique Bella" />
+      </a>
+      <nav id="nav" class="nav" aria-label="Menu principal">
+        <ul class="nav__list">
+          <li><a href="#novidades">Novidades</a></li>
+          <li><a href="#vestidos">Vestidos</a></li>
+          <li><a href="#blusas">Blusas</a></li>
+          <li><a href="#saias">Saias</a></li>
+          <li><a href="#calcados">Calçados</a></li>
+          <li><a href="#acessorios">Acessórios</a></li>
+          <li><a href="#pagamento">Pagamento</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+
+      <div class="header__actions">
+        <input id="searchInput" class="search" type="search" placeholder="Buscar produtos..." aria-label="Buscar produtos">
+        <button class="btn-icon" id="cartToggle" aria-label="Abrir carrinho" aria-haspopup="dialog" aria-controls="carrinhoDrawer">
+          <span class="cart-count" id="cartCount">0</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M7 4h-2l-1 2v13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V6l-1-2h-2"/>
+            <path d="M3 6h18"/>
+            <circle cx="9" cy="20" r="1.5"/>
+            <circle cx="15" cy="20" r="1.5"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero" role="banner" aria-label="Banner principal">
+    <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDAwIiBoZWlnaHQ9IjUwMCI+CiAgPHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgZmlsbD0iI2Y5ZWVmMiIvPgogIDx0ZXh0IHg9IjUwJSIgeT0iNTAlIiBkb21pbmFudC1iYXNlbGluZT0ibWlkZGxlIiB0ZXh0LWFuY2hvcj0ibWlkZGxlIgogICAgICAgIGZvbnQtZmFtaWx5PSJBcmlhbCwgSGVsdmV0aWNhLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjM2IiBmaWxsPSIjYjM1YTdmIj5CYW5uZXIgLSBDb2xlw6fDo28gUHJpbWF2ZXJhPC90ZXh0Pgo8L3N2Zz4=" alt="Banner: Coleção Primavera" />
+    <div class="hero__content">
+      <h1>Elegância que dura — sem exageros.</h1>
+      <p>Moda feminina conservadora, bonita e dinâmica para todos os momentos.</p>
+      <a href="#novidades" class="btn btn--primary">Ver novidades</a>
+    </div>
+  </section>
+
+  <main id="conteudo" class="container">
+    <!-- Catálogos/Tabs -->
+    <section class="catalogs" aria-label="Catálogos">
+      <div class="tabs" role="tablist" aria-label="Catálogos de produtos">
+        <button role="tab" aria-selected="true" aria-controls="tab-novidades" id="tabbtn-novidades" class="tab active">Novidades</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-vestidos" id="tabbtn-vestidos" class="tab">Vestidos</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-blusas" id="tabbtn-blusas" class="tab">Blusas</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-saias" id="tabbtn-saias" class="tab">Saias</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-calcados" id="tabbtn-calcados" class="tab">Calçados</button>
+        <button role="tab" aria-selected="false" aria-controls="tab-acessorios" id="tabbtn-acessorios" class="tab">Acessórios</button>
+      </div>
+
+      <div id="novidades" class="grid products" data-catalog="novidades" role="tabpanel" aria-labelledby="tabbtn-novidades"></div>
+      <div id="vestidos" class="grid products" data-catalog="vestidos" role="tabpanel" aria-labelledby="tabbtn-vestidos" hidden></div>
+      <div id="blusas" class="grid products" data-catalog="blusas" role="tabpanel" aria-labelledby="tabbtn-blusas" hidden></div>
+      <div id="saias" class="grid products" data-catalog="saias" role="tabpanel" aria-labelledby="tabbtn-saias" hidden></div>
+      <div id="calcados" class="grid products" data-catalog="calcados" role="tabpanel" aria-labelledby="tabbtn-calcados" hidden></div>
+      <div id="acessorios" class="grid products" data-catalog="acessorios" role="tabpanel" aria-labelledby="tabbtn-acessorios" hidden></div>
+    </section>
+
+    <section class="cta">
+      <div class="cta__card">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iNDAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWZlZWY5Ii8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiM1YTZiYjMiPkNhdGVnb3JpYTwvdGV4dD4KPC9zdmc+" alt="Categoria destaque" class="cta__img"/>
+        <div class="cta__content">
+          <h2>Monte seu look completo</h2>
+          <p>Combine vestidos, blusas e acessórios para criar um estilo elegante e atemporal.</p>
+          <a href="#vestidos" class="btn">Explorar vestidos</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="pagamento" class="payments">
+      <h2>Formas de pagamento</h2>
+      <ul class="payments__list" aria-label="Métodos aceitos">
+        <li class="payments__item">
+          <div class="pay-icon" aria-hidden="true">PIX</div>
+          <span>Pix</span>
+        </li>
+        <li class="payments__item">
+          <div class="pay-icon" aria-hidden="true">💳</div>
+          <span>Cartões (Crédito/Débito)</span>
+        </li>
+        <li class="payments__item">
+          <div class="pay-icon" aria-hidden="true">🧾</div>
+          <span>Boleto</span>
+        </li>
+      </ul>
+      <p class="hint">Integrações futuras: Mercado Pago, Stripe, PagSeguro.</p>
+    </section>
+
+    <section id="contato" class="contact">
+      <h2>Contato</h2>
+      <div class="contact__grid">
+        <div>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/5500000000000" target="_blank" rel="noopener">Fale conosco</a></p>
+          <p><strong>Instagram:</strong> <a href="#" target="_blank" rel="noopener">@boutiquebella</a></p>
+          <p><strong>E-mail:</strong> <a href="mailto:contato@boutiquebella.com">contato@boutiquebella.com</a></p>
+        </div>
+        <form id="newsletterForm" class="newsletter" aria-label="Assinar newsletter">
+          <label for="email">Receba novidades</label>
+          <div class="newsletter__row">
+            <input id="email" type="email" placeholder="Seu e-mail" required>
+            <button class="btn btn--primary" type="submit">Assinar</button>
+          </div>
+          <small>Você pode cancelar a qualquer momento.</small>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Boutique Bella. Todos os direitos reservados.</p>
+      <nav aria-label="Links do rodapé">
+        <a href="#">Política de Privacidade</a>
+        <a href="#">Trocas & Devoluções</a>
+        <a href="#">Frete & Prazo</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Carrinho Drawer -->
+  <aside id="carrinhoDrawer" class="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
+    <div class="drawer__header">
+      <h2 id="drawerTitle">Seu Carrinho</h2>
+      <button class="btn-icon" id="drawerClose" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div id="cartItems" class="drawer__body"></div>
+    <div class="drawer__footer">
+      <div class="totals">
+        <span>Subtotal:</span>
+        <strong id="cartSubtotal">R$ 0,00</strong>
+      </div>
+      <button id="checkoutBtn" class="btn btn--primary">Finalizar compra</button>
+    </div>
+  </aside>
+
+  <!-- Checkout (simulado) -->
+  <dialog id="checkoutModal" class="modal" aria-labelledby="checkoutTitle">
+    <h3 id="checkoutTitle">Finalizar compra</h3>
+    <form id="checkoutForm" method="dialog">
+      <label>Nome completo
+        <input type="text" name="nome" required>
+      </label>
+      <label>E-mail
+        <input type="email" name="email" required>
+      </label>
+      <label>Método de pagamento
+        <select name="pagamento" required>
+          <option value="pix">Pix</option>
+          <option value="credito">Cartão de Crédito</option>
+          <option value="boleto">Boleto</option>
+        </select>
+      </label>
+      <div class="modal__actions">
+        <button value="cancel" class="btn btn--ghost">Cancelar</button>
+        <button id="confirmOrder" value="confirm" class="btn btn--primary">Confirmar</button>
+      </div>
+      <p class="hint">Integração real do pagamento será adicionada aqui (Mercado Pago / Stripe / PagSeguro).</p>
+    </form>
+  </dialog>
+
+  <script>
+    window.__SEED_PRODUCTS__ = [{"id": "D001", "name": "Vestido Midi Floral", "price": 179.9, "category": "vestidos", "tag": "Novidade", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "D002", "name": "Vestido Envelope", "price": 199.9, "category": "vestidos", "tag": "Best-seller", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "D003", "name": "Vestido Tubinho Preto", "price": 149.9, "category": "vestidos", "tag": "Clássico", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "T001", "name": "Blusa Renda Off-White", "price": 89.9, "category": "blusas", "tag": "Essencial", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "T002", "name": "Camisa Alfaiataria Rosa", "price": 129.9, "category": "blusas", "tag": "Novidade", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "B001", "name": "Saia Midi Plissada", "price": 139.9, "category": "saias", "tag": "Elegante", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "B002", "name": "Calça Wide Leg", "price": 169.9, "category": "calcas", "tag": "Conforto", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "A001", "name": "Bolsa Tiracolo Croco", "price": 119.9, "category": "acessorios", "tag": "Atemporal", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "A002", "name": "Cinto Fivela Dourada", "price": 59.9, "category": "acessorios", "tag": "Detalhe", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "S001", "name": "Sandália Salto Bloco", "price": 159.9, "category": "calcados", "tag": "Conforto", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}, {"id": "S002", "name": "Scarpin Clássico Nude", "price": 189.9, "category": "calcados", "tag": "Clássico", "image": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI4MDAiIGhlaWdodD0iODAwIj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWxsPSIjZWVmOWYxIi8+CiAgPHRleHQgeD0iNTAlIiB5PSI1MCUiIGRvbWluYW50LWJhc2VsaW5lPSJtaWRkbGUiIHRleHQtYW5jaG9yPSJtaWRkbGUiCiAgICAgICAgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMzYiIGZpbGw9IiMyZjdhNGYiPlByb2R1dG88L3RleHQ+Cjwvc3ZnPg=="}];
+  </script>
+  <script src="app.js" defer></script>
+</body>
+</html>
